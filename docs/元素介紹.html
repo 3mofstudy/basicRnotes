@@ -23,7 +23,7 @@
 <meta name="author" content="露西Lucy" />
 
 
-<meta name="date" content="2025-03-18" />
+<meta name="date" content="2026-12-15" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -52,6 +52,18 @@
 <link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
 <link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
 <script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<!--
+GA4 尚未啟用。
+建立 GA4 網站資料串流後，請以後台提供的完整 Google 代碼取代本段註解。
+保留代碼的 script 標籤，不要額外加上 html、head 或 body 標籤。
+bookdown 會透過 _output.yml 的 includes.in_header 將本檔加入各章 HTML 的 head。
+-->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NPRF95KX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 
 <style type="text/css">
@@ -145,8 +157,9 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <ul>
 <li class="chapter" data-level="1.1" data-path="index.html"><a href="index.html#%E9%97%9C%E6%96%BC%E4%BD%9C%E8%80%85"><i class="fa fa-check"></i><b>1.1</b> 關於作者</a></li>
 <li class="chapter" data-level="1.2" data-path="index.html"><a href="index.html#%E5%AF%AB%E6%9B%B8%E7%9A%84%E8%B5%B7%E6%BA%90"><i class="fa fa-check"></i><b>1.2</b> 寫書的起源</a></li>
-<li class="chapter" data-level="1.3" data-path="index.html"><a href="index.html#%E6%9C%AC%E6%9B%B8%E7%9A%84%E7%90%86%E8%A7%A3"><i class="fa fa-check"></i><b>1.3</b> 本書的理解</a></li>
-<li class="chapter" data-level="1.4" data-path="index.html"><a href="index.html#%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99"><i class="fa fa-check"></i><b>1.4</b> 參考資料</a></li>
+<li class="chapter" data-level="1.3" data-path="index.html"><a href="index.html#%E6%9C%AC%E6%9B%B8%E5%85%A7%E5%AE%B9%E8%88%87%E9%81%A9%E5%90%88%E8%AE%80%E8%80%85"><i class="fa fa-check"></i><b>1.3</b> 本書內容與適合讀者</a></li>
+<li class="chapter" data-level="1.4" data-path="index.html"><a href="index.html#%E6%9C%AC%E6%9B%B8%E7%9A%84%E7%90%86%E8%A7%A3"><i class="fa fa-check"></i><b>1.4</b> 閱讀與練習建議</a></li>
+<li class="chapter" data-level="1.5" data-path="index.html"><a href="index.html#%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99"><i class="fa fa-check"></i><b>1.5</b> 參考資料</a></li>
 </ul></li>
 <li class="chapter" data-level="2" data-path="系統環境設定.html"><a href="系統環境設定.html"><i class="fa fa-check"></i><b>2</b> 系統環境設定</a>
 <ul>
@@ -476,11 +489,11 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <p><strong>(1) 取得當下時間資訊</strong></p>
 <p>R內建有幾個函數，可以查詢當下系統的日期、時間及時區資訊</p>
 <div class="sourceCode" id="cb40"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb40-1"><a href="元素介紹.html#cb40-1" tabindex="-1"></a><span class="fu">Sys.Date</span>()  <span class="co">#當前日期  類似lubridate::today()     </span></span></code></pre></div>
-<pre><code>## [1] &quot;2025-11-16&quot;</code></pre>
+<pre><code>## [1] &quot;2026-12-15&quot;</code></pre>
 <div class="sourceCode" id="cb42"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb42-1"><a href="元素介紹.html#cb42-1" tabindex="-1"></a><span class="fu">date</span>()      <span class="co">#當前系統日期和時間  </span></span></code></pre></div>
-<pre><code>## [1] &quot;Sun Nov 16 22:23:29 2025&quot;</code></pre>
+<pre><code>## [1] &quot;Tue Dec 15 15:18:26 2026&quot;</code></pre>
 <div class="sourceCode" id="cb44"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb44-1"><a href="元素介紹.html#cb44-1" tabindex="-1"></a><span class="fu">Sys.time</span>()  <span class="co">#當前系統日期和時間  lubridate::now()</span></span></code></pre></div>
-<pre><code>## [1] &quot;2025-11-16 22:23:29 CST&quot;</code></pre>
+<pre><code>## [1] &quot;2026-12-15 15:18:26 CST&quot;</code></pre>
 <div class="sourceCode" id="cb46"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb46-1"><a href="元素介紹.html#cb46-1" tabindex="-1"></a><span class="fu">Sys.timezone</span>() <span class="co">#有關時區的信息將返回當前時區的名稱</span></span></code></pre></div>
 <pre><code>## [1] &quot;Asia/Taipei&quot;</code></pre>
 <p><strong>(2) as.Date 函數(文字轉日期)</strong></p>
@@ -563,26 +576,26 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <p><strong>(4) 擷取特定日期格式</strong></p>
 <div class="sourceCode" id="cb56"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb56-1"><a href="元素介紹.html#cb56-1" tabindex="-1"></a><span class="co">#輸出年份：</span></span>
 <span id="cb56-2"><a href="元素介紹.html#cb56-2" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%Y&quot;</span>)   </span></code></pre></div>
-<pre><code>## [1] &quot;2025&quot;</code></pre>
+<pre><code>## [1] &quot;2026&quot;</code></pre>
 <div class="sourceCode" id="cb58"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb58-1"><a href="元素介紹.html#cb58-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%y&quot;</span>)  </span></code></pre></div>
-<pre><code>## [1] &quot;25&quot;</code></pre>
+<pre><code>## [1] &quot;26&quot;</code></pre>
 <div class="sourceCode" id="cb60"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb60-1"><a href="元素介紹.html#cb60-1" tabindex="-1"></a><span class="co">#輸出月份：</span></span>
 <span id="cb60-2"><a href="元素介紹.html#cb60-2" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%m&quot;</span>)</span></code></pre></div>
-<pre><code>## [1] &quot;11&quot;</code></pre>
+<pre><code>## [1] &quot;12&quot;</code></pre>
 <div class="sourceCode" id="cb62"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb62-1"><a href="元素介紹.html#cb62-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%b&quot;</span>)   </span></code></pre></div>
-<pre><code>## [1] &quot;十一月&quot;</code></pre>
+<pre><code>## [1] &quot;十二月&quot;</code></pre>
 <div class="sourceCode" id="cb64"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb64-1"><a href="元素介紹.html#cb64-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%B&quot;</span>)</span></code></pre></div>
-<pre><code>## [1] &quot;十一月&quot;</code></pre>
+<pre><code>## [1] &quot;十二月&quot;</code></pre>
 <div class="sourceCode" id="cb66"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb66-1"><a href="元素介紹.html#cb66-1" tabindex="-1"></a><span class="co">#輸出日期：</span></span>
 <span id="cb66-2"><a href="元素介紹.html#cb66-2" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%d&quot;</span>) </span></code></pre></div>
-<pre><code>## [1] &quot;16&quot;</code></pre>
+<pre><code>## [1] &quot;15&quot;</code></pre>
 <div class="sourceCode" id="cb68"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb68-1"><a href="元素介紹.html#cb68-1" tabindex="-1"></a><span class="co">#輸出星期：</span></span>
 <span id="cb68-2"><a href="元素介紹.html#cb68-2" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%A&quot;</span>) </span></code></pre></div>
-<pre><code>## [1] &quot;星期日&quot;</code></pre>
+<pre><code>## [1] &quot;星期二&quot;</code></pre>
 <div class="sourceCode" id="cb70"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb70-1"><a href="元素介紹.html#cb70-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%a&quot;</span>)</span></code></pre></div>
-<pre><code>## [1] &quot;週日&quot;</code></pre>
+<pre><code>## [1] &quot;週二&quot;</code></pre>
 <div class="sourceCode" id="cb72"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb72-1"><a href="元素介紹.html#cb72-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%u&quot;</span>)</span></code></pre></div>
-<pre><code>## [1] &quot;7&quot;</code></pre>
+<pre><code>## [1] &quot;2&quot;</code></pre>
 <div class="sourceCode" id="cb74"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb74-1"><a href="元素介紹.html#cb74-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">as.Date</span>(<span class="st">&quot;2024-02-01&quot;</span>),<span class="at">format=</span><span class="st">&quot;%w&quot;</span>)</span></code></pre></div>
 <pre><code>## [1] &quot;4&quot;</code></pre>
 <div class="sourceCode" id="cb76"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb76-1"><a href="元素介紹.html#cb76-1" tabindex="-1"></a><span class="co">#輸出週數：</span></span>
@@ -633,15 +646,15 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </table>
 <p><strong>(6) 擷取特定時間格式</strong></p>
 <div class="sourceCode" id="cb79"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb79-1"><a href="元素介紹.html#cb79-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.time</span>(),<span class="at">format=</span><span class="st">&quot;%H&quot;</span>) <span class="co">#輸出小時</span></span></code></pre></div>
-<pre><code>## [1] &quot;22&quot;</code></pre>
+<pre><code>## [1] &quot;15&quot;</code></pre>
 <div class="sourceCode" id="cb81"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb81-1"><a href="元素介紹.html#cb81-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.time</span>(),<span class="at">format=</span><span class="st">&quot;%M&quot;</span>) <span class="co">#輸出分鐘</span></span></code></pre></div>
-<pre><code>## [1] &quot;23&quot;</code></pre>
+<pre><code>## [1] &quot;18&quot;</code></pre>
 <div class="sourceCode" id="cb83"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb83-1"><a href="元素介紹.html#cb83-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.time</span>(),<span class="at">format=</span><span class="st">&quot;%S&quot;</span>) <span class="co">#輸出秒數</span></span></code></pre></div>
-<pre><code>## [1] &quot;29&quot;</code></pre>
+<pre><code>## [1] &quot;26&quot;</code></pre>
 <div class="sourceCode" id="cb85"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb85-1"><a href="元素介紹.html#cb85-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;%Y年%m月%d日&quot;</span>) </span></code></pre></div>
-<pre><code>## [1] &quot;2025年11月16日&quot;</code></pre>
+<pre><code>## [1] &quot;2026年12月15日&quot;</code></pre>
 <div class="sourceCode" id="cb87"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb87-1"><a href="元素介紹.html#cb87-1" tabindex="-1"></a><span class="fu">format</span>(<span class="fu">Sys.Date</span>(),<span class="at">format=</span><span class="st">&quot;西元%Y年%m月%d日&quot;</span>)  </span></code></pre></div>
-<pre><code>## [1] &quot;西元2025年11月16日&quot;</code></pre>
+<pre><code>## [1] &quot;西元2026年12月15日&quot;</code></pre>
 <p><strong>(7) 日期時間的加減</strong></p>
 <div class="sourceCode" id="cb89"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb89-1"><a href="元素介紹.html#cb89-1" tabindex="-1"></a><span class="co">#單純加秒數</span></span>
 <span id="cb89-2"><a href="元素介紹.html#cb89-2" tabindex="-1"></a>D1<span class="sc">+</span><span class="dv">1</span></span></code></pre></div>

@@ -23,7 +23,7 @@
 <meta name="author" content="露西Lucy" />
 
 
-<meta name="date" content="2025-03-18" />
+<meta name="date" content="2026-12-15" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -52,6 +52,18 @@
 <link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
 <link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
 <script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<!--
+GA4 尚未啟用。
+建立 GA4 網站資料串流後，請以後台提供的完整 Google 代碼取代本段註解。
+保留代碼的 script 標籤，不要額外加上 html、head 或 body 標籤。
+bookdown 會透過 _output.yml 的 includes.in_header 將本檔加入各章 HTML 的 head。
+-->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NPRF95KX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 
 <style type="text/css">
@@ -145,8 +157,9 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <ul>
 <li class="chapter" data-level="1.1" data-path="index.html"><a href="index.html#%E9%97%9C%E6%96%BC%E4%BD%9C%E8%80%85"><i class="fa fa-check"></i><b>1.1</b> 關於作者</a></li>
 <li class="chapter" data-level="1.2" data-path="index.html"><a href="index.html#%E5%AF%AB%E6%9B%B8%E7%9A%84%E8%B5%B7%E6%BA%90"><i class="fa fa-check"></i><b>1.2</b> 寫書的起源</a></li>
-<li class="chapter" data-level="1.3" data-path="index.html"><a href="index.html#%E6%9C%AC%E6%9B%B8%E7%9A%84%E7%90%86%E8%A7%A3"><i class="fa fa-check"></i><b>1.3</b> 本書的理解</a></li>
-<li class="chapter" data-level="1.4" data-path="index.html"><a href="index.html#%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99"><i class="fa fa-check"></i><b>1.4</b> 參考資料</a></li>
+<li class="chapter" data-level="1.3" data-path="index.html"><a href="index.html#%E6%9C%AC%E6%9B%B8%E5%85%A7%E5%AE%B9%E8%88%87%E9%81%A9%E5%90%88%E8%AE%80%E8%80%85"><i class="fa fa-check"></i><b>1.3</b> 本書內容與適合讀者</a></li>
+<li class="chapter" data-level="1.4" data-path="index.html"><a href="index.html#%E6%9C%AC%E6%9B%B8%E7%9A%84%E7%90%86%E8%A7%A3"><i class="fa fa-check"></i><b>1.4</b> 閱讀與練習建議</a></li>
+<li class="chapter" data-level="1.5" data-path="index.html"><a href="index.html#%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99"><i class="fa fa-check"></i><b>1.5</b> 參考資料</a></li>
 </ul></li>
 <li class="chapter" data-level="2" data-path="系統環境設定.html"><a href="系統環境設定.html"><i class="fa fa-check"></i><b>2</b> 系統環境設定</a>
 <ul>
@@ -562,34 +575,34 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <div class="sourceCode" id="cb129"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb129-1"><a href="資料結構.html#cb129-1" tabindex="-1"></a><span class="co"># 查看前5筆</span></span>
 <span id="cb129-2"><a href="資料結構.html#cb129-2" tabindex="-1"></a><span class="fu">head</span>(score)</span></code></pre></div>
 <pre><code>##   CLASS SEX   AREA CS ES MS
-## 1  甲班  女 興和里 62 78 72
-## 2  甲班  女 興和里 43 73 69
-## 3  甲班  女 仁善里 46 89 61
-## 4  甲班  女 興和里 73 73 81
-## 5  甲班  女 仁善里 69 51 89
-## 6  甲班  女 復興里 71 54 90</code></pre>
+## 1  甲班  男 復興里 42 79 87
+## 2  甲班  男 瑞興里 50 95 56
+## 3  甲班  男 復興里 57 82 44
+## 4  甲班  女 瑞興里 47 69 75
+## 5  甲班  女 仁善里 52 83 41
+## 6  甲班  女 仁善里 31 81 87</code></pre>
 <div class="sourceCode" id="cb131"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb131-1"><a href="資料結構.html#cb131-1" tabindex="-1"></a><span class="co"># 查看最後5筆</span></span>
 <span id="cb131-2"><a href="資料結構.html#cb131-2" tabindex="-1"></a><span class="fu">tail</span>(score)</span></code></pre></div>
-<pre><code>##    CLASS SEX   AREA CS ES MS
-## 25  丙班  女 瑞興里 53 93 80
-## 26  丙班  男 瑞興里 40 88 69
-## 27  丙班  男 瑞興里 57 79 51
-## 28  丙班  女 仁善里 40 56 47
-## 29  丙班  女 瑞興里 79 70 52
-## 30  丙班  女 復興里 37 72 41</code></pre>
+<pre><code>##    CLASS SEX   AREA CS  ES MS
+## 25  丙班  男 興和里 64  87 81
+## 26  丙班  女 復興里 58  56 61
+## 27  丙班  女 瑞興里 68 100 73
+## 28  丙班  女 仁善里 32  90 62
+## 29  丙班  男 復興里 55  69 41
+## 30  丙班  女 復興里 38  61 76</code></pre>
 <div class="sourceCode" id="cb133"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb133-1"><a href="資料結構.html#cb133-1" tabindex="-1"></a><span class="co"># 查看前10筆</span></span>
 <span id="cb133-2"><a href="資料結構.html#cb133-2" tabindex="-1"></a><span class="fu">head</span>(score ,<span class="at">n=</span><span class="dv">10</span>)</span></code></pre></div>
 <pre><code>##    CLASS SEX   AREA CS ES MS
-## 1   甲班  女 興和里 62 78 72
-## 2   甲班  女 興和里 43 73 69
-## 3   甲班  女 仁善里 46 89 61
-## 4   甲班  女 興和里 73 73 81
-## 5   甲班  女 仁善里 69 51 89
-## 6   甲班  女 復興里 71 54 90
-## 7   甲班  女 興和里 51 75 55
-## 8   甲班  男 復興里 49 72 80
-## 9   甲班  女 瑞興里 57 62 55
-## 10  甲班  女 興和里 47 82 46</code></pre>
+## 1   甲班  男 復興里 42 79 87
+## 2   甲班  男 瑞興里 50 95 56
+## 3   甲班  男 復興里 57 82 44
+## 4   甲班  女 瑞興里 47 69 75
+## 5   甲班  女 仁善里 52 83 41
+## 6   甲班  女 仁善里 31 81 87
+## 7   甲班  男 復興里 44 90 43
+## 8   甲班  男 仁善里 53 95 56
+## 9   甲班  女 瑞興里 73 82 50
+## 10  甲班  女 瑞興里 54 54 66</code></pre>
 <ol start="4" style="list-style-type: decimal">
 <li>data.frame 行與列 之 數量查詢</li>
 </ol>
@@ -609,11 +622,11 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb141-2"><a href="資料結構.html#cb141-2" tabindex="-1"></a><span class="fu">str</span>(score)</span></code></pre></div>
 <pre><code>## &#39;data.frame&#39;:    30 obs. of  6 variables:
 ##  $ CLASS: chr  &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; ...
-##  $ SEX  : chr  &quot;女&quot; &quot;女&quot; &quot;女&quot; &quot;女&quot; ...
-##  $ AREA : chr  &quot;興和里&quot; &quot;興和里&quot; &quot;仁善里&quot; &quot;興和里&quot; ...
-##  $ CS   : int  62 43 46 73 69 71 51 49 57 47 ...
-##  $ ES   : int  78 73 89 73 51 54 75 72 62 82 ...
-##  $ MS   : int  72 69 61 81 89 90 55 80 55 46 ...</code></pre>
+##  $ SEX  : chr  &quot;男&quot; &quot;男&quot; &quot;男&quot; &quot;女&quot; ...
+##  $ AREA : chr  &quot;復興里&quot; &quot;瑞興里&quot; &quot;復興里&quot; &quot;瑞興里&quot; ...
+##  $ CS   : int  42 50 57 47 52 31 44 53 73 54 ...
+##  $ ES   : int  79 95 82 69 83 81 90 95 82 54 ...
+##  $ MS   : int  87 56 44 75 41 87 43 56 50 66 ...</code></pre>
 <p>6.查詢欄位名/行名</p>
 <div class="sourceCode" id="cb143"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb143-1"><a href="資料結構.html#cb143-1" tabindex="-1"></a><span class="co"># 查詢欄位名  </span></span>
 <span id="cb143-2"><a href="資料結構.html#cb143-2" tabindex="-1"></a><span class="fu">colnames</span>(score) <span class="co"># 也可使用 names(score)</span></span></code></pre></div>
@@ -636,84 +649,84 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <p>data.frame，用中括弧[,]來找出行列內容,第一個引數代表rows數，第二個引數代表column數，第二個引數數字代表某欄位順序，也可以直接輸入變數名稱直接提取資料出來，此外data.frame+$+變數名稱，可以提取整欄資料</p>
 <div class="sourceCode" id="cb150"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb150-1"><a href="資料結構.html#cb150-1" tabindex="-1"></a>score[<span class="dv">3</span>,]  <span class="co">#提取第三位同學整筆資料</span></span></code></pre></div>
 <pre><code>##   班級 性別   居住 國文 英文 數學
-## 3 甲班   女 仁善里   46   89   61</code></pre>
+## 3 甲班   男 復興里   57   82   44</code></pre>
 <div class="sourceCode" id="cb152"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb152-1"><a href="資料結構.html#cb152-1" tabindex="-1"></a>score[,<span class="dv">5</span>]  <span class="co">#提取第5欄資料，英文成績</span></span></code></pre></div>
-<pre><code>##  [1] 78 73 89 73 51 54 75 72 62 82 54 67 99 89 69 66 95 99 79 97 74 76 75 86 93
-## [26] 88 79 56 70 72</code></pre>
+<pre><code>##  [1]  79  95  82  69  83  81  90  95  82  54  70  88  73  88  57  86  81  85  83
+## [20]  90  98  84  65  50  87  56 100  90  69  61</code></pre>
 <div class="sourceCode" id="cb154"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb154-1"><a href="資料結構.html#cb154-1" tabindex="-1"></a>score[<span class="fu">c</span>(<span class="dv">9</span>,<span class="dv">2</span>,<span class="dv">18</span>,<span class="dv">15</span>),] <span class="co">#提取第9,2,18,15位同學整筆資料</span></span></code></pre></div>
 <pre><code>##    班級 性別   居住 國文 英文 數學
-## 9  甲班   女 瑞興里   57   62   55
-## 2  甲班   女 興和里   43   73   69
-## 18 乙班   男 復興里   44   99   66
-## 15 乙班   女 仁善里   41   69   40</code></pre>
+## 9  甲班   女 瑞興里   73   82   50
+## 2  甲班   男 瑞興里   50   95   56
+## 18 乙班   女 興和里   56   85   43
+## 15 乙班   女 仁善里   34   57   68</code></pre>
 <div class="sourceCode" id="cb156"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb156-1"><a href="資料結構.html#cb156-1" tabindex="-1"></a>score[,<span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">5</span>)] <span class="co">#提取第1,2,5欄資料(班級 性別 英文)</span></span></code></pre></div>
 <pre><code>##    班級 性別 英文
-## 1  甲班   女   78
-## 2  甲班   女   73
-## 3  甲班   女   89
-## 4  甲班   女   73
-## 5  甲班   女   51
-## 6  甲班   女   54
-## 7  甲班   女   75
-## 8  甲班   男   72
-## 9  甲班   女   62
-## 10 甲班   女   82
-## 11 乙班   女   54
-## 12 乙班   女   67
-## 13 乙班   男   99
-## 14 乙班   男   89
-## 15 乙班   女   69
-## 16 乙班   男   66
-## 17 乙班   男   95
-## 18 乙班   男   99
-## 19 乙班   男   79
-## 20 乙班   男   97
-## 21 丙班   男   74
-## 22 丙班   女   76
-## 23 丙班   男   75
-## 24 丙班   男   86
-## 25 丙班   女   93
-## 26 丙班   男   88
-## 27 丙班   男   79
-## 28 丙班   女   56
-## 29 丙班   女   70
-## 30 丙班   女   72</code></pre>
+## 1  甲班   男   79
+## 2  甲班   男   95
+## 3  甲班   男   82
+## 4  甲班   女   69
+## 5  甲班   女   83
+## 6  甲班   女   81
+## 7  甲班   男   90
+## 8  甲班   男   95
+## 9  甲班   女   82
+## 10 甲班   女   54
+## 11 乙班   男   70
+## 12 乙班   男   88
+## 13 乙班   女   73
+## 14 乙班   男   88
+## 15 乙班   女   57
+## 16 乙班   女   86
+## 17 乙班   男   81
+## 18 乙班   女   85
+## 19 乙班   女   83
+## 20 乙班   男   90
+## 21 丙班   女   98
+## 22 丙班   男   84
+## 23 丙班   女   65
+## 24 丙班   男   50
+## 25 丙班   男   87
+## 26 丙班   女   56
+## 27 丙班   女  100
+## 28 丙班   女   90
+## 29 丙班   男   69
+## 30 丙班   女   61</code></pre>
 <div class="sourceCode" id="cb158"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb158-1"><a href="資料結構.html#cb158-1" tabindex="-1"></a>score[<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>,<span class="dv">1</span><span class="sc">:</span><span class="dv">4</span>]  <span class="co">#指定某範圍的資料提取</span></span></code></pre></div>
 <pre><code>##   班級 性別   居住 國文
-## 1 甲班   女 興和里   62
-## 2 甲班   女 興和里   43</code></pre>
+## 1 甲班   男 復興里   42
+## 2 甲班   男 瑞興里   50</code></pre>
 <div class="sourceCode" id="cb160"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb160-1"><a href="資料結構.html#cb160-1" tabindex="-1"></a>score[,<span class="fu">c</span>(<span class="st">&quot;班級&quot;</span>,<span class="st">&quot;英文&quot;</span>)]  <span class="co"># 可直接鍵入變數名稱提取某欄位完整資料</span></span></code></pre></div>
 <pre><code>##    班級 英文
-## 1  甲班   78
-## 2  甲班   73
-## 3  甲班   89
-## 4  甲班   73
-## 5  甲班   51
-## 6  甲班   54
-## 7  甲班   75
-## 8  甲班   72
-## 9  甲班   62
-## 10 甲班   82
-## 11 乙班   54
-## 12 乙班   67
-## 13 乙班   99
-## 14 乙班   89
-## 15 乙班   69
-## 16 乙班   66
-## 17 乙班   95
-## 18 乙班   99
-## 19 乙班   79
-## 20 乙班   97
-## 21 丙班   74
-## 22 丙班   76
-## 23 丙班   75
-## 24 丙班   86
-## 25 丙班   93
-## 26 丙班   88
-## 27 丙班   79
-## 28 丙班   56
-## 29 丙班   70
-## 30 丙班   72</code></pre>
+## 1  甲班   79
+## 2  甲班   95
+## 3  甲班   82
+## 4  甲班   69
+## 5  甲班   83
+## 6  甲班   81
+## 7  甲班   90
+## 8  甲班   95
+## 9  甲班   82
+## 10 甲班   54
+## 11 乙班   70
+## 12 乙班   88
+## 13 乙班   73
+## 14 乙班   88
+## 15 乙班   57
+## 16 乙班   86
+## 17 乙班   81
+## 18 乙班   85
+## 19 乙班   83
+## 20 乙班   90
+## 21 丙班   98
+## 22 丙班   84
+## 23 丙班   65
+## 24 丙班   50
+## 25 丙班   87
+## 26 丙班   56
+## 27 丙班  100
+## 28 丙班   90
+## 29 丙班   69
+## 30 丙班   61</code></pre>
 <div class="sourceCode" id="cb162"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb162-1"><a href="資料結構.html#cb162-1" tabindex="-1"></a>score<span class="sc">$</span>班級      <span class="co"># $+變數名稱可以提取某變數完整資料</span></span></code></pre></div>
 <pre><code>##  [1] &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot; &quot;甲班&quot;
 ## [11] &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot; &quot;乙班&quot;
@@ -726,36 +739,36 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb164-2"><a href="資料結構.html#cb164-2" tabindex="-1"></a>addRow <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;甲班&quot;</span>  , <span class="st">&quot;女&quot;</span>, <span class="st">&quot;興和里&quot;</span> ,  <span class="st">&quot;42&quot;</span> ,  <span class="st">&quot;83&quot;</span> , <span class="st">&quot;57&quot;</span>)</span>
 <span id="cb164-3"><a href="資料結構.html#cb164-3" tabindex="-1"></a><span class="fu">rbind</span>(score,addRow)</span></code></pre></div>
 <pre><code>##    班級 性別   居住 國文 英文 數學
-## 1  甲班   女 興和里   62   78   72
-## 2  甲班   女 興和里   43   73   69
-## 3  甲班   女 仁善里   46   89   61
-## 4  甲班   女 興和里   73   73   81
-## 5  甲班   女 仁善里   69   51   89
-## 6  甲班   女 復興里   71   54   90
-## 7  甲班   女 興和里   51   75   55
-## 8  甲班   男 復興里   49   72   80
-## 9  甲班   女 瑞興里   57   62   55
-## 10 甲班   女 興和里   47   82   46
-## 11 乙班   女 仁善里   73   54   77
-## 12 乙班   女 仁善里   40   67   65
-## 13 乙班   男 復興里   69   99   88
-## 14 乙班   男 興和里   52   89   65
-## 15 乙班   女 仁善里   41   69   40
-## 16 乙班   男 復興里   53   66   66
-## 17 乙班   男 仁善里   37   95   76
-## 18 乙班   男 復興里   44   99   66
-## 19 乙班   男 瑞興里   56   79   41
-## 20 乙班   男 復興里   47   97   56
-## 21 丙班   男 瑞興里   40   74   69
-## 22 丙班   女 興和里   38   76   67
-## 23 丙班   男 興和里   69   75   56
-## 24 丙班   男 仁善里   68   86   52
-## 25 丙班   女 瑞興里   53   93   80
-## 26 丙班   男 瑞興里   40   88   69
-## 27 丙班   男 瑞興里   57   79   51
-## 28 丙班   女 仁善里   40   56   47
-## 29 丙班   女 瑞興里   79   70   52
-## 30 丙班   女 復興里   37   72   41
+## 1  甲班   男 復興里   42   79   87
+## 2  甲班   男 瑞興里   50   95   56
+## 3  甲班   男 復興里   57   82   44
+## 4  甲班   女 瑞興里   47   69   75
+## 5  甲班   女 仁善里   52   83   41
+## 6  甲班   女 仁善里   31   81   87
+## 7  甲班   男 復興里   44   90   43
+## 8  甲班   男 仁善里   53   95   56
+## 9  甲班   女 瑞興里   73   82   50
+## 10 甲班   女 瑞興里   54   54   66
+## 11 乙班   男 瑞興里   31   70   86
+## 12 乙班   男 仁善里   58   88   52
+## 13 乙班   女 復興里   34   73   72
+## 14 乙班   男 仁善里   50   88   80
+## 15 乙班   女 仁善里   34   57   68
+## 16 乙班   女 瑞興里   58   86   66
+## 17 乙班   男 復興里   71   81   72
+## 18 乙班   女 興和里   56   85   43
+## 19 乙班   女 瑞興里   73   83   65
+## 20 乙班   男 瑞興里   32   90   84
+## 21 丙班   女 復興里   32   98   64
+## 22 丙班   男 興和里   58   84   46
+## 23 丙班   女 興和里   60   65   81
+## 24 丙班   男 復興里   74   50   85
+## 25 丙班   男 興和里   64   87   81
+## 26 丙班   女 復興里   58   56   61
+## 27 丙班   女 瑞興里   68  100   73
+## 28 丙班   女 仁善里   32   90   62
+## 29 丙班   男 復興里   55   69   41
+## 30 丙班   女 復興里   38   61   76
 ## 31 甲班   女 興和里   42   83   57</code></pre>
 <div class="sourceCode" id="cb166"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb166-1"><a href="資料結構.html#cb166-1" tabindex="-1"></a><span class="co">#增加欄位</span></span>
 <span id="cb166-2"><a href="資料結構.html#cb166-2" tabindex="-1"></a></span>
@@ -763,23 +776,23 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb166-4"><a href="資料結構.html#cb166-4" tabindex="-1"></a>score <span class="ot">&lt;-</span> <span class="fu">cbind</span>(score,自然)</span>
 <span id="cb166-5"><a href="資料結構.html#cb166-5" tabindex="-1"></a><span class="fu">head</span>(score)</span></code></pre></div>
 <pre><code>##   班級 性別   居住 國文 英文 數學 自然
-## 1 甲班   女 興和里   62   78   72   67
-## 2 甲班   女 興和里   43   73   69   94
-## 3 甲班   女 仁善里   46   89   61   92
-## 4 甲班   女 興和里   73   73   81   89
-## 5 甲班   女 仁善里   69   51   89   59
-## 6 甲班   女 復興里   71   54   90   92</code></pre>
+## 1 甲班   男 復興里   42   79   87   96
+## 2 甲班   男 瑞興里   50   95   56   60
+## 3 甲班   男 復興里   57   82   44   83
+## 4 甲班   女 瑞興里   47   69   75   89
+## 5 甲班   女 仁善里   52   83   41   79
+## 6 甲班   女 仁善里   31   81   87   84</code></pre>
 <p>善用$和賦值，也可以新增變數</p>
 <div class="sourceCode" id="cb168"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb168-1"><a href="資料結構.html#cb168-1" tabindex="-1"></a><span class="co">#增加欄位</span></span>
 <span id="cb168-2"><a href="資料結構.html#cb168-2" tabindex="-1"></a>score<span class="sc">$</span>社會 <span class="ot">&lt;-</span>  <span class="fu">sample</span>(<span class="dv">50</span><span class="sc">:</span><span class="dv">100</span>,<span class="dv">30</span>,<span class="at">replace =</span> T)</span>
 <span id="cb168-3"><a href="資料結構.html#cb168-3" tabindex="-1"></a><span class="fu">head</span>(score)</span></code></pre></div>
 <pre><code>##   班級 性別   居住 國文 英文 數學 自然 社會
-## 1 甲班   女 興和里   62   78   72   67   52
-## 2 甲班   女 興和里   43   73   69   94   52
-## 3 甲班   女 仁善里   46   89   61   92   79
-## 4 甲班   女 興和里   73   73   81   89  100
-## 5 甲班   女 仁善里   69   51   89   59   70
-## 6 甲班   女 復興里   71   54   90   92   56</code></pre>
+## 1 甲班   男 復興里   42   79   87   96   90
+## 2 甲班   男 瑞興里   50   95   56   60   91
+## 3 甲班   男 復興里   57   82   44   83   89
+## 4 甲班   女 瑞興里   47   69   75   89   99
+## 5 甲班   女 仁善里   52   83   41   79   93
+## 6 甲班   女 仁善里   31   81   87   84   71</code></pre>
 </div>
 <div id="三維結構-list" class="section level3 hasAnchor" number="4.2.2">
 <h3><span class="header-section-number">4.2.2</span> 三維結構 (list)<a href="資料結構.html#%E4%B8%89%E7%B6%AD%E7%B5%90%E6%A7%8B-list" class="anchor-section" aria-label="Anchor link to header"></a></h3>
@@ -795,22 +808,22 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </ol>
 <div class="sourceCode" id="cb171"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb171-1"><a href="資料結構.html#cb171-1" tabindex="-1"></a>DT[<span class="dv">1</span>]  <span class="co">#使用[]提取</span></span></code></pre></div>
 <pre><code>## $考試日期
-## [1] &quot;2025-11-16&quot;</code></pre>
+## [1] &quot;2026-12-15&quot;</code></pre>
 <div class="sourceCode" id="cb173"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb173-1"><a href="資料結構.html#cb173-1" tabindex="-1"></a>DT[<span class="dv">2</span>]  <span class="co">#使用[]提取</span></span></code></pre></div>
 <pre><code>## $考試類型
 ## [1] &quot;期中考試&quot;</code></pre>
 <div class="sourceCode" id="cb175"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb175-1"><a href="資料結構.html#cb175-1" tabindex="-1"></a>DT<span class="sc">$</span>Score  <span class="co">#使用$提取</span></span></code></pre></div>
 <pre><code>##    班級 性別   居住 國文 英文 數學 自然 社會
-## 1  甲班   女 興和里   62   78   72   67   52
-## 2  甲班   女 興和里   43   73   69   94   52
-## 3  甲班   女 仁善里   46   89   61   92   79
-## 4  甲班   女 興和里   73   73   81   89  100
-## 5  甲班   女 仁善里   69   51   89   59   70
-## 6  甲班   女 復興里   71   54   90   92   56
-## 7  甲班   女 興和里   51   75   55   96   73
-## 8  甲班   男 復興里   49   72   80   61   55
-## 9  甲班   女 瑞興里   57   62   55   68   98
-## 10 甲班   女 興和里   47   82   46   66   82</code></pre>
+## 1  甲班   男 復興里   42   79   87   96   90
+## 2  甲班   男 瑞興里   50   95   56   60   91
+## 3  甲班   男 復興里   57   82   44   83   89
+## 4  甲班   女 瑞興里   47   69   75   89   99
+## 5  甲班   女 仁善里   52   83   41   79   93
+## 6  甲班   女 仁善里   31   81   87   84   71
+## 7  甲班   男 復興里   44   90   43   84   80
+## 8  甲班   男 仁善里   53   95   56   54   88
+## 9  甲班   女 瑞興里   73   82   50   60   76
+## 10 甲班   女 瑞興里   54   54   66   98   71</code></pre>
 <ol start="3" style="list-style-type: decimal">
 <li>DT[3] 和DT[[3]] 差別，list的DT第三個向度是data.frame，若是想向下繼續擷取行列內容時， 就需要兩個中括弧[[]]，先將data.frame提取出來，之後再用[]選擇想要行列擷取出來</li>
 </ol>
@@ -819,23 +832,23 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 ## NULL</code></pre>
 <div class="sourceCode" id="cb179"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb179-1"><a href="資料結構.html#cb179-1" tabindex="-1"></a>DT[[<span class="dv">3</span>]][<span class="dv">2</span>]</span></code></pre></div>
 <pre><code>##    性別
-## 1    女
-## 2    女
-## 3    女
+## 1    男
+## 2    男
+## 3    男
 ## 4    女
 ## 5    女
 ## 6    女
-## 7    女
+## 7    男
 ## 8    男
 ## 9    女
 ## 10   女</code></pre>
 <div class="sourceCode" id="cb181"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb181-1"><a href="資料結構.html#cb181-1" tabindex="-1"></a>DT[[<span class="dv">3</span>]][<span class="dv">6</span><span class="sc">:</span><span class="dv">10</span>,<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>]</span></code></pre></div>
 <pre><code>##    班級 性別   居住 國文 英文
-## 6  甲班   女 復興里   71   54
-## 7  甲班   女 興和里   51   75
-## 8  甲班   男 復興里   49   72
-## 9  甲班   女 瑞興里   57   62
-## 10 甲班   女 興和里   47   82</code></pre>
+## 6  甲班   女 仁善里   31   81
+## 7  甲班   男 復興里   44   90
+## 8  甲班   男 仁善里   53   95
+## 9  甲班   女 瑞興里   73   82
+## 10 甲班   女 瑞興里   54   54</code></pre>
 </div>
 </div>
 <div id="特殊資料結構" class="section level2 hasAnchor" number="4.3">

@@ -3,3 +3,5 @@
 .Rproj.user
 *.Rproj
 
+# Intermediate book figures; published copies are in docs/.
+/bookdownproj_files/
